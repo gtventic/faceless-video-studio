@@ -1,0 +1,18 @@
+{
+ "title": "The coffee that costs a house",
+ "look": "2d",
+ "format": "wide",
+ "theme": "dusk",
+ "voice": "am_michael",
+ "music": "calm",
+ "cast": {
+  "leo": {"shirt": "#ff6b5e", "pants": "#33415c", "hair": "short", "hairColor": "#3b2417"},
+  "mia": {"shirt": "#2a9d8f", "pants": "#3a2e5c", "hair": "long", "hairColor": "#8a3b1e", "skin": "#c98d64"}
+ },
+ "scenes": [
+  {"say": "Leo's morning coffee will cost him more than three hundred thousand dollars.", "place": "street", "cam": "wide push", "actors": [{"who": "leo", "x": -2.4, "to": -0.6, "pose": "walk", "mood": "happy", "holding": "coffee", "acts": [{"at": "thousand", "pose": "scared", "mood": "shocked"}]}], "show": [{"type": "count", "at": "three", "to": 300000, "prefix": "$", "side": "right", "suffix": "+"}]},
+  {"say": "He thinks it's only six dollars. And honestly, so did I.", "place": "room", "cam": "mid left", "on": "leo", "actors": [{"who": "leo", "x": -0.8, "pose": "shrug", "mood": "smug", "acts": [{"at": "honestly", "pose": "think", "mood": "worried"}]}], "props": [{"id": "coffee", "x": 0.05, "y": 1.35, "s": 1.2, "at": "six", "float": true}, {"id": "cash", "x": 0.9, "y": 1.35, "s": 0.9, "at": "dollars", "float": true}]},
+  {"speaker": "mia", "voice": "af_heart", "say": "Six dollars a day, invested at six percent for forty years, looks like this.", "place": "office", "cam": "wide push", "actors": [{"who": "mia", "x": -1.9, "pose": "talk", "mood": "neutral", "acts": [{"at": "looks", "pose": "point", "mood": "happy"}]}, {"who": "leo", "x": -0.7, "face": -1, "pose": "crossed", "mood": "smug", "acts": [{"at": "forty", "pose": "scared", "mood": "shocked", "face": 1}]}], "show": [{"type": "line", "at": "invested", "title": "Six dollars a day", "items": [0, 12, 29, 51, 81, 120, 173, 244, 339], "over": 2.4}]},
+  {"say": "So skip the cup? No. Just know the price before you drink it.", "place": "park", "cam": "wide orbit", "actors": [{"who": "leo", "x": 0.2, "pose": "shrug", "mood": "worried", "acts": [{"at": "just", "pose": "cheer", "mood": "happy"}]}], "props": [{"id": "coffee", "x": -1.3, "at": 0, "s": 1.7}, {"id": "bag", "x": 1.7, "at": "price", "s": 1.2, "in": "drop"}], "show": [{"type": "title", "at": "price", "text": "Know the price"}]}
+ ]
+}

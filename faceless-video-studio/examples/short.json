@@ -1,0 +1,16 @@
+{
+ "title": "Why you wake up at 3am",
+ "look": "stick",
+ "format": "short",
+ "theme": "sky",
+ "voice": "am_puck",
+ "music": "tense",
+ "cast": {
+  "sam": {"shirt": "#5b5bd6", "hair": "spiky", "hairColor": "#f4a300"}
+ },
+ "scenes": [
+  {"say": "It's 3 a.m. and your brain just turned itself on.", "place": "bedroom", "night": true, "cam": "wide push", "actors": [{"who": "sam", "x": 0.2, "pose": "lie", "mood": "tired", "acts": [{"at": "brain", "pose": "scared", "mood": "shocked"}]}], "props": [{"id": "clock", "x": -0.75, "y": 1.9, "s": 0.9, "at": 0, "float": true}, {"id": "bulb", "x": 0.4, "y": 2.1, "s": 0.8, "at": "turned"}]},
+  {"say": "Three things did it. Stress, sugar, and that glowing phone.", "place": "studio", "cam": "wide still", "actors": [{"who": "sam", "x": 0, "pose": "think", "mood": "worried", "acts": [{"at": "sugar", "pose": "shrug"}, {"at": "phone", "pose": "hold", "holding": "phone", "mood": "shocked"}]}], "show": [{"type": "list", "at": "three", "title": "What woke you", "items": ["Stress", "Sugar", "Your phone"], "times": ["stress", "sugar", "phone"]}]},
+  {"say": "Put it in the kitchen tonight. You'll sleep.", "place": "park", "cam": "wide left", "actors": [{"who": "sam", "x": -0.9, "to": 0.5, "pose": "run", "mood": "happy", "acts": [{"at": "sleep", "pose": "cheer"}]}], "show": [{"type": "title", "at": "tonight", "text": "Phone out, lights out"}]}
+ ]
+}
